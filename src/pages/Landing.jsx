@@ -4,7 +4,7 @@ const Landing = () => {
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#050b08] text-[#E6FFF3]">
 
-      {/* BACKGROUND GLOWS */}
+      {/* BG GLOWS */}
       <div className="absolute -top-40 -left-40 w-[320px] h-[320px] md:w-[520px] md:h-[520px]
                       bg-[#2DCB73]/25 rounded-full blur-[140px] animate-floatSlow" />
       <div className="absolute top-1/3 -right-40 w-[320px] h-[320px] md:w-[520px] md:h-[520px]

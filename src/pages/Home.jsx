@@ -25,7 +25,7 @@ const Home = () => {
 
       <div className="flex flex-col lg:flex-row gap-10">
 
-        {/* CREATE COLLECTION */}
+        {/* Create Collection */}
         <div className="w-full lg:w-[40%] bg-[#0f2e21] border border-[#1f3d2e]
                         rounded-2xl p-6 sm:p-8 shadow-lg">
           <h2 className="text-xl sm:text-2xl font-semibold text-[#6EE7A8] mb-6">

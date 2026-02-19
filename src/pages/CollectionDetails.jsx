@@ -40,7 +40,7 @@ const CollectionDetails = () => {
           {collection.description}
         </p>
 
-        {/* PROGRESS */}
+
         <div className="bg-[#0f2e21] border border-[#1f3d2e]
                         rounded-xl p-5 mb-10">
           <div className="flex justify-between mb-2 text-sm">
@@ -55,7 +55,7 @@ const CollectionDetails = () => {
           </div>
         </div>
 
-        {/* ADD RESOURCE */}
+        {/* Add Resource */}
         <div className="bg-[#0f2e21] border border-[#1f3d2e]
                         rounded-2xl p-6 mb-10">
           <h3 className="text-xl font-semibold mb-4">Add Resource</h3>
@@ -91,7 +91,7 @@ const CollectionDetails = () => {
           </div>
         </div>
 
-        {/* RESOURCES */}
+        {/* Resources */}
         <div className="space-y-5">
           {collection.resources.map((res) => (
             <div
