@@ -29,12 +29,16 @@ const CollectionDetails = () => {
   const progress = total === 0 ? 0 : Math.round((completed / total) * 100);
 
   return (
-    <div className="min-h-screen bg-[#050b08] px-6 py-10 text-[#E6FFF3] page-enter">
+    <div className="min-h-screen bg-[#050b08] px-4 sm:px-6 py-10 text-[#E6FFF3] page-enter">
 
       <div className="max-w-4xl mx-auto">
 
-        <h1 className="text-5xl font-bold mb-2">{collection.title}</h1>
-        <p className="text-[#8FBFA5] mb-10">{collection.description}</p>
+        <h1 className="text-3xl sm:text-5xl font-bold mb-2">
+          {collection.title}
+        </h1>
+        <p className="text-[#8FBFA5] mb-10">
+          {collection.description}
+        </p>
 
         {/* PROGRESS */}
         <div className="bg-[#0f2e21] border border-[#1f3d2e]
@@ -56,7 +60,7 @@ const CollectionDetails = () => {
                         rounded-2xl p-6 mb-10">
           <h3 className="text-xl font-semibold mb-4">Add Resource</h3>
 
-          <div className="flex gap-4">
+          <div className="flex flex-col sm:flex-row gap-4">
             <input
               value={title}
               onChange={(e) => setTitle(e.target.value)}
@@ -70,8 +74,7 @@ const CollectionDetails = () => {
               value={type}
               onChange={(e) => setType(e.target.value)}
               className="px-4 py-3 rounded-lg bg-[#0b1f16]
-                         border border-[#1f3d2e]"
-            >
+                         border border-[#1f3d2e]">
               <option>Article</option>
               <option>Video</option>
               <option>PDF</option>
@@ -82,8 +85,7 @@ const CollectionDetails = () => {
             <button
               onClick={handleAddResource}
               className="bg-[#22c55e] hover:bg-[#16a34a]
-                         text-black font-semibold px-6 rounded-lg"
-            >
+                         text-black font-semibold px-6 py-3 rounded-lg">
               Add
             </button>
           </div>
@@ -96,8 +98,7 @@ const CollectionDetails = () => {
               key={res.id}
               className="bg-[#0f2e21] border border-[#1f3d2e]
                          rounded-2xl p-5 hover:border-[#2DCB73]
-                         transition-all"
-            >
+                         transition-all">
               <div className="flex justify-between items-center">
                 <h4 className="font-semibold">{res.title}</h4>
                 <span className={`text-xs px-3 py-1 rounded-full ${
@@ -113,8 +114,7 @@ const CollectionDetails = () => {
                 <span>{res.type}</span>
                 <button
                   onClick={() => toggleResourceStatus(collection.id, res.id)}
-                  className="text-[#2DCB73] hover:underline"
-                >
+                  className="text-[#2DCB73] hover:underline">
                   Toggle Status
                 </button>
               </div>
